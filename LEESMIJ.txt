@@ -1,0 +1,12 @@
+Mijn Thuis PWA 0.5
+
+1. Pak het ZIP-bestand uit.
+2. Upload de bestanden uit de map mijn-thuis-pwa naar de hoofdmap van een HTTPS-website (bijvoorbeeld GitHub Pages).
+3. Open de HTTPS-link op je iPhone in Safari.
+4. Tik op Delen en vervolgens Zet op beginscherm.
+
+Een HTML-bestand rechtstreeks openen vanaf de schijf is geen installeerbare PWA. Service workers vereisen HTTPS (of localhost).
+
+Dit is een demonstratie. Geen echte apparaatkoppelingen. De afvalstatus en gekozen instellingen worden lokaal per browser opgeslagen en niet gedeeld met gezinsleden.
+
+Iconen zijn lokaal gemaakt.
